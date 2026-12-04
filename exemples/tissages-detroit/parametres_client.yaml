@@ -1,0 +1,10 @@
+# Société fictive, données inventées pour tester Proximo Audit. Toute ressemblance serait fortuite.
+client:
+  nom: Tissages du Détroit SARL (société fictive)
+  secteur: Textile
+  ville: Tanger
+exercice:
+  debut: '2025-01-01'
+  date_cloture: '2025-12-31'
+  date_arrete_comptes: '2026-01-31'
+seuil_signification: 700000

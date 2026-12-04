@@ -1,0 +1,3 @@
+﻿id_anomalie;test_id;type_anomalie;cle_principale;cles_associees;description;montant_concerne
+A001;T01;Facture d'achat saisie deux fois (même référence);AC-2025-0151;AC-2025-0137;Facture 001-2504-9739 de FRN-001 (164755.64 MAD) ressaisie le 12/05/2025;164755.64
+A002;T10;Série de factures aux premiers chiffres anormaux (loi de Benford);FRN-009;;60 factures de FRN-009 comprises entre 4 000 et 6 900 MAD (chiffres 4, 5 et 6 sur-représentés);

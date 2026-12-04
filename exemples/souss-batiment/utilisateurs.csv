@@ -1,0 +1,10 @@
+﻿Login;Nom complet;Matricule;Profil;Création fournisseur;Saisie facture;Paiement;Administrateur;Statut;Type de compte;Dernière connexion
+w.mansouri;Wafae Mansouri;S001;Directeur général;Non;Non;Non;Non;Actif;Nominatif;19/12/2025 09:30
+t.qadiri;Tarik Qadiri;S002;Directeur administratif et financier;Non;Non;Oui;Non;Actif;Nominatif;19/12/2025 09:30
+a.marrakchi;Amine Marrakchi;S003;Comptabilité fournisseurs;Non;Oui;Non;Non;Actif;Nominatif;19/12/2025 09:30
+c.amrani;Chaimae Amrani;S004;Comptabilité clients;Non;Oui;Non;Non;Actif;Nominatif;19/12/2025 09:30
+s.mernissi;Salma Mernissi;S005;Trésorerie;Non;Non;Oui;Non;Actif;Nominatif;19/12/2025 09:30
+o.cherkaoui;Othmane Cherkaoui;S006;Responsable achats;Oui;Oui;Oui;Non;Actif;Nominatif;19/12/2025 09:30
+l.elfassi;Loubna El Fassi;S007;Gestion de la paie;Non;Non;Non;Non;Actif;Nominatif;19/12/2025 09:30
+k.naciri;Khadija Naciri;S008;Contrôle de gestion;Non;Non;Non;Non;Actif;Nominatif;19/12/2025 09:30
+i.kabbaj;Ikram Kabbaj;S009;Administrateur systèmes;Non;Non;Non;Oui;Actif;Nominatif;19/12/2025 09:30

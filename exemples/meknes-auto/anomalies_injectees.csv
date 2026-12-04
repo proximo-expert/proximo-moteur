@@ -1,0 +1,3 @@
+﻿id_anomalie;test_id;type_anomalie;cle_principale;cles_associees;description;montant_concerne
+A001;T08;RIB fournisseur identique au RIB d'un salarié;FRN-003;S013;RIB de FRN-003 = RIB du salarié S013;
+A002;T13;Compte actif d'une personne partie;c.tounsi;;Compte c.tounsi : actif, connexion le 12/09/2025 après son départ (31/03/2025);

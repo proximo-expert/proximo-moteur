@@ -1,0 +1,60 @@
+﻿id_anomalie;test_id;type_anomalie;cle_principale;cles_associees;description;montant_concerne
+A001;T01;Facture d'achat saisie deux fois (même référence);AC-2025-0129;AC-2025-0116;Facture FA-29874 de FRN-015 (135972.81 MAD) ressaisie le 2025-04-07;135972.81
+A002;T01;Facture d'achat saisie deux fois (même référence);AC-2025-0328;AC-2025-0313;Facture FA-63834 de FRN-028 (249426.94 MAD) ressaisie le 2025-09-08;249426.94
+A003;T01;Facture d'achat saisie deux fois (même référence);AC-2025-0350;AC-2025-0336;Facture F-23959 de FRN-029 (1801.83 MAD) ressaisie le 2025-09-18;1801.83
+A004;T01;Quasi-doublon : même fournisseur et montant, autre référence;AC-2025-0237;AC-2025-0225;Même montant 1481.12 MAD chez FRN-017 à 8 jours d'écart;1481.12
+A005;T02;Paiement fournisseur en double (même référence);BQ-2025-0024;BQ-2025-0021;Paiement de 5633.17 MAD à FRN-018 effectué deux fois;5633.17
+A006;T02;Paiement fournisseur en double (même référence);BQ-2025-0472;BQ-2025-0461;Paiement de 8057.67 MAD à FRN-020 effectué deux fois;8057.67
+A007;T02;Paiement fournisseur en double (sans référence);BQ-2025-0535;BQ-2025-0529;Paiement de 25414.85 MAD à FRN-028 effectué deux fois;25414.85
+A008;T03;Écriture saisie un week-end;AC-2025-0102;;Pièce saisie le 15/03/2025 (samedi);
+A009;T03;Écriture saisie un week-end;FAC-2025-0137;;Pièce saisie le 26/04/2025 (samedi);
+A010;T03;Écriture saisie un week-end;AC-2025-0221;;Pièce saisie le 14/06/2025 (samedi);
+A011;T03;Écriture saisie un week-end;AC-2025-0317;;Pièce saisie le 30/08/2025 (samedi);
+A012;T03;Écriture saisie un week-end;FAC-2025-0306;;Pièce saisie le 21/09/2025 (dimanche);
+A013;T03;Écriture saisie un week-end;FAC-2025-0395;;Pièce saisie le 09/11/2025 (dimanche);
+A014;T03;Écriture saisie un jour férié;AC-2025-0161;;Pièce saisie le 01/05/2025 (jour férié);
+A015;T03;Écriture saisie un jour férié;AC-2025-0284;;Pièce saisie le 30/07/2025 (jour férié);
+A016;T03;Écriture saisie un jour férié;FAC-2025-0392;;Pièce saisie le 06/11/2025 (jour férié);
+A017;T03;Écriture saisie la nuit;FAC-2025-0045;;Pièce saisie à 23:12 le 12/02/2025;
+A018;T03;Écriture saisie la nuit;AC-2025-0183;;Pièce saisie à 02:40 le 22/05/2025;
+A019;T03;Écriture saisie la nuit;FAC-2025-0293;;Pièce saisie à 22:05 le 10/09/2025;
+A020;T03;Écriture saisie la nuit;AC-2025-0419;;Pièce saisie à 05:20 le 24/10/2025;
+A021;T03;Écriture saisie hors horaires ouvrés;AC-2025-0228;;Pièce saisie à 19:45;
+A022;T03;Écriture saisie hors horaires ouvrés;AC-2025-0384;;Pièce saisie à 07:20;
+A023;T04;Écriture datée après la clôture de l'exercice;AC-2025-0513;;Pièce datée du 05/01/2026, exercice clos le 31/12/2025;
+A024;T04;Écriture datée après la clôture de l'exercice;AC-2025-0514;;Pièce datée du 06/01/2026, exercice clos le 31/12/2025;
+A025;T04;Écriture datée après la clôture de l'exercice;FAC-2025-0443;;Pièce datée du 07/01/2026, exercice clos le 31/12/2025;
+A026;T04;Écriture de l'exercice saisie après l'arrêté des comptes;FAC-2025-0441;;Pièce datée du 29/12/2025 saisie le 10/02/2026 (arrêté au 31/01/2026);
+A027;T04;Écriture de l'exercice saisie après l'arrêté des comptes;FAC-2025-0442;;Pièce datée du 30/12/2025 saisie le 12/02/2026 (arrêté au 31/01/2026);
+A028;T04;Écriture de l'exercice saisie après l'arrêté des comptes;AC-2025-0511;;Pièce datée du 23/12/2025 saisie le 17/02/2026 (arrêté au 31/01/2026);
+A029;T05;Acompte fournisseur au montant rond;BQ-2025-0019;;Paiement de 20000 MAD à FRN-002;20000.00
+A030;T05;Acompte fournisseur au montant rond;BQ-2025-0113;;Paiement de 35000 MAD à FRN-008;35000.00
+A031;T05;Acompte fournisseur au montant rond;BQ-2025-0321;;Paiement de 50000 MAD à FRN-015;50000.00
+A032;T05;Acompte fournisseur au montant rond;BQ-2025-0515;;Paiement de 12000 MAD à FRN-019;12000.00
+A033;T05;Acompte fournisseur au montant rond;BQ-2025-0676;;Paiement de 80000 MAD à FRN-021;80000.00
+A034;T06;Paiement fractionné sous le seuil de 50 000 MAD (3 virements);BQ-2025-0269;BQ-2025-0269|BQ-2025-0277|BQ-2025-0288;3 virements de 47 350,15 / 48 920,80 / 47 009,45 MAD à FRN-006 en 6 jours;143280.40
+A035;T06;Paiement fractionné sous le seuil de 50 000 MAD (2 virements);BQ-2025-0483;BQ-2025-0483|BQ-2025-0485;2 virements de 49 712,30 et 49 900,04 MAD à FRN-013 en 2 jours;99612.34
+A036;T06;Factures d'achat fractionnées sous le seuil de 100 000 MAD (3 factures);AC-2025-0381;AC-2025-0381|AC-2025-0385|AC-2025-0389;3 factures de 97 450,20 / 98 310,75 / 96 900,10 MAD de FRN-009 en 4 jours;292661.05
+A037;T07;Fournisseur créé puis payé en 2 jours;FRN-024;AC-2025-0106|BQ-2025-0061;FRN-024 créé le 18/03/2025, payé le 20/03/2025 (38412.60 MAD);38412.60
+A038;T07;Fournisseur créé puis payé en 2 jours;FRN-025;AC-2025-0259|BQ-2025-0357;FRN-025 créé le 08/07/2025, payé le 10/07/2025 (61750.35 MAD);61750.35
+A039;T07;Fournisseur créé puis payé en 2 jours;FRN-026;AC-2025-0402|BQ-2025-0582;FRN-026 créé le 14/10/2025, payé le 16/10/2025 (41200.55 MAD);41200.55
+A040;T08;RIB fournisseur identique au RIB d'un salarié;FRN-004;S016;RIB de FRN-004 = RIB du salarié S016;
+A041;T08;RIB fournisseur identique au RIB d'un salarié;FRN-011;S009;RIB de FRN-011 = RIB du salarié S009;
+A042;T10;Série de factures aux premiers chiffres anormaux (loi de Benford);FRN-023;;60 factures de FRN-023 comprises entre 4 000 et 6 900 MAD (chiffres 4, 5 et 6 sur-représentés);
+A043;T11;Salaire versé après la sortie du salarié;PA-2025-0141;S021;S021 sorti le 30/04/2025, salaire de 05/2025 versé (16271.85 MAD);16271.85
+A044;T11;Salaire versé après la sortie du salarié;PA-2025-0168;S021;S021 sorti le 30/04/2025, salaire de 06/2025 versé (16313.03 MAD);16313.03
+A045;T11;Salaire versé après la sortie du salarié;PA-2025-0195;S021;S021 sorti le 30/04/2025, salaire de 07/2025 versé (16116.95 MAD);16116.95
+A046;T11;Salaire versé après la sortie du salarié;PA-2025-0221;S022;S022 sorti le 15/07/2025, salaire de 08/2025 versé (5811.95 MAD);5811.95
+A047;T11;Salaire versé après la sortie du salarié;PA-2025-0246;S022;S022 sorti le 15/07/2025, salaire de 09/2025 versé (6021.26 MAD);6021.26
+A048;T12;Cumul création fournisseur + saisie facture + paiement;m.alaoui;;Compte m.alaoui : 3 droits incompatibles;
+A049;T12;Cumul création fournisseur + paiement;k.berrada;;Compte k.berrada : 2 droits incompatibles;
+A050;T13;Compte actif d'une personne partie;o.fassi;;Compte o.fassi : actif, connexion le 12/09/2025 après son départ (31/03/2025);
+A051;T13;Compte actif d'une personne partie;r.kettani;;Compte r.kettani : actif, parti le 31/08/2025;
+A052;T13;Compte actif d'une personne partie;i.sebti;;Compte i.sebti : actif, parti le 31/05/2025;
+A053;T14;Compte utilisateur générique actif;admin;;Compte admin : compte administrateur générique;
+A054;T14;Compte utilisateur générique actif;compta;;Compte compta : compte partagé de la comptabilité;
+A055;T14;Compte utilisateur générique actif;stagiaire;;Compte stagiaire : compte générique de stagiaire;
+A056;T09;Numéro de facture de vente manquant;FAC-2025-0079;;Le numéro FAC-2025-0079 n'existe pas dans le journal des ventes (facture supprimée ?);
+A057;T09;Numéro de facture de vente manquant;FAC-2025-0206;;Le numéro FAC-2025-0206 n'existe pas dans le journal des ventes (facture supprimée ?);
+A058;T09;Numéro de facture de vente manquant;FAC-2025-0207;;Le numéro FAC-2025-0207 n'existe pas dans le journal des ventes (facture supprimée ?);
+A059;T09;Numéro de facture de vente manquant;FAC-2025-0324;;Le numéro FAC-2025-0324 n'existe pas dans le journal des ventes (facture supprimée ?);

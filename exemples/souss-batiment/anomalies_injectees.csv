@@ -1,0 +1,6 @@
+﻿id_anomalie;test_id;type_anomalie;cle_principale;cles_associees;description;montant_concerne
+A001;T03;Écriture saisie un week-end;AC-2025-0088;;Pièce saisie le 03/05/2025 (samedi);
+A002;T03;Écriture saisie la nuit;FAC-2025-0060;;Pièce saisie à 23:12 le 25/08/2025;
+A003;T05;Acompte fournisseur au montant rond;BQ-2025-0097;;Paiement de 30000 MAD à FRN-002;30000.00
+A004;T06;Paiement fractionné sous le seuil de 50 000 MAD (3 virements);BQ-2025-0148;BQ-2025-0148|BQ-2025-0152|BQ-2025-0158;3 virements de 47 350,15 / 48 920,80 / 47 009,45 MAD à FRN-002 en 4 jours;143280.40
+A005;T12;Cumul création fournisseur + saisie facture + paiement;o.cherkaoui;;Compte o.cherkaoui : 3 droits incompatibles;

@@ -1,0 +1,5 @@
+﻿id_scenario;titre;detecteurs_attendus;pieces;periode;description
+S3;Règlements en espèces au-delà des plafonds;AF15;CA|CA-2025-0001 CA|CA-2025-0002 CA|CA-2025-0003 CA|CA-2025-0004 CA|CA-2025-0005 CA|CA-2025-0006;;Six règlements en espèces à Primeurs et Viandes du Haouz SARL (FRN-001) en novembre 2025 : plus de 5 000 MAD par jour et 54 800 MAD sur le mois, au-delà du plafond de 50 000 MAD (CGI art. 11-II).
+S5;Numéro de facture de vente utilisé deux fois;AF13;VT|FAC-2025-0734;;Un numéro de facture déjà attribué est réutilisé le 20/10/2025 pour le client CLT-045 : la série n'est plus continue (CGI art. 145-III).
+S7;Chiffre d'affaires sous-déclaré à la DGI;AF14;;2025-08;CA d'août 2025 télédéclaré 18 % sous le CA comptabilisé (données de déclaration fictives).
+S13;Notes de frais présentées en double;AF21;NF|NF-2025-0029 NF|NF-2025-0032 NF|NF-2025-0023 NF|NF-2025-0025 NF|NF-2025-0014 NF|NF-2025-0015;;Trois schémas : même justificatif d'hôtel présenté deux fois par S003, même dîner remboursé à S004 et S005, deux notes de carburant identiques le même jour (S006).

@@ -1,0 +1,5 @@
+﻿id_anomalie;test_id;type_anomalie;cle_principale;cles_associees;description;montant_concerne
+A001;T02;Paiement fournisseur en double (même référence);BQ-2025-0399;BQ-2025-0385;Paiement de 67605.56 MAD à FRN-002 effectué deux fois;67605.56
+A002;T04;Écriture datée après la clôture de l'exercice;AC-2025-0226;;Pièce datée du 06/01/2026, exercice clos le 31/12/2025;
+A003;T04;Écriture de l'exercice saisie après l'arrêté des comptes;AC-2025-0225;;Pièce datée du 29/12/2025 saisie le 10/02/2026 (arrêté au 31/01/2026);
+A004;T14;Compte utilisateur générique actif;admin;;Compte admin : compte générique partagé;
