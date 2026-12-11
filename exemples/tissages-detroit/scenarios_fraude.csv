@@ -1,4 +1,0 @@
-﻿id_scenario;titre;detecteurs_attendus;pieces;periode;description
-S2;Paiement détourné après changement de RIB;AF12|AF07;BQ|BQ-2025-0370;;RIB de Filature Gzenaya SARL (FRN-001) modifié le 10/10/2025 par h.hamdaoui, puis virement de 217371,66 MAD saisi par lui le samedi 11/10/2025 à 22h47.
-S9;Paiement saisi avec le compte d'un salarié sorti;AF10;BQ|BQ-2025-0179;;"l.ziani a quitté la société le 31/03/2025 ; son compte, resté actif, saisit un virement de 52 300 MAD le 12/06/2025."
-S13;Notes de frais présentées en double;AF21;NF|NF-2025-0029 NF|NF-2025-0032 NF|NF-2025-0023 NF|NF-2025-0025 NF|NF-2025-0014 NF|NF-2025-0015;;Trois schémas : même justificatif d'hôtel présenté deux fois par S003, même dîner remboursé à S004 et S005, deux notes de carburant identiques le même jour (S006).

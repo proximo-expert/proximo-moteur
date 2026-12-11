@@ -1,4 +1,0 @@
-﻿id_anomalie;test_id;type_anomalie;cle_principale;cles_associees;description;montant_concerne
-A001;T09;Numéro de facture de vente manquant;FAC-2025-0097;;Le numéro FAC-2025-0097 n'existe pas dans le journal des ventes (facture supprimée ?);
-A002;T09;Numéro de facture de vente manquant;FAC-2025-0341;;Le numéro FAC-2025-0341 n'existe pas dans le journal des ventes (facture supprimée ?);
-A003;T14;Compte utilisateur générique actif;compta;;Compte compta : compte générique partagé;

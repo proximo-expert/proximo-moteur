@@ -1,3 +1,0 @@
-﻿id_anomalie;test_id;type_anomalie;cle_principale;cles_associees;description;montant_concerne
-A001;T06;Paiement fractionné sous le seuil de 50 000 MAD (3 virements);BQ-2025-0121;BQ-2025-0121|BQ-2025-0124|BQ-2025-0128;3 virements de 47 350,15 / 48 920,80 / 47 009,45 MAD à FRN-002 en 4 jours;143280.40
-A002;T11;Salaire versé après la sortie du salarié;PA-2025-0149;S013;S013 sorti le 31/07/2025, salaire de 08/2025 versé (9618.70 MAD);9618.70
