@@ -1,4 +1,0 @@
-﻿id_anomalie;test_id;type_anomalie;cle_principale;cles_associees;description;montant_concerne
-A001;T03;Écriture saisie un week-end;AC-2025-0102;;Pièce saisie le 03/05/2025 (samedi);
-A002;T03;Écriture saisie la nuit;FAC-2025-0491;;Pièce saisie à 23:12 le 03/06/2025;
-A003;T14;Compte utilisateur générique actif;compta;;Compte compta : compte générique partagé;
